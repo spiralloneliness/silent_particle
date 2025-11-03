@@ -1,0 +1,112 @@
+@charset "utf-8";
+
+/* font-family: 'KoPub Dotum', 'KoPub Batang'; */
+
+@import url(https://github.com/adrinerDP/font-kopub.git);
+
+a {
+    color: #D62B74;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.whole {
+    width: 100%;
+    max-width: 1280px;
+    padding: 20px;
+    padding-left: 40px;
+    margin: 0 auto;
+    background-color: #FFE3EE;
+    color: #D62B74;
+    font-family: 'KoPub Dotum';
+    font-size: 20px;
+    line-height: 40px;
+    letter-spacing: -0.8px;
+    box-sizing: border-box;
+}
+
+img {
+    width: 400px;
+    margin-top: 80px;
+    border-radius: 50%;
+}
+
+header {
+    text-align: center;
+}
+
+.ryeong {
+    font-family: 'KoPub Batang';
+}
+
+
+.sentence {
+    font-weight: 500;
+    font-size: 22px;
+    font-style: italic;
+    border-bottom: 2px solid #D62B74;
+    padding-bottom: 40px;
+}
+
+.main p {
+    font-size: 22px;
+    border-bottom: 2px solid #D62B74;
+    padding: 0 40px 20px;
+}
+
+.summary {
+    font-size: 22px;
+    border-bottom: 2px solid #D62B74;
+    padding-bottom: 20px;
+    margin-bottom: 40px;
+}
+
+
+
+.going {
+    font-size: 24px;
+    font-family: 'KoPub Batang';
+    font-style: italic;
+    border-bottom: 2px solid #D62B74;
+    padding: 0 40px 20px;
+    margin-bottom: 40px;
+}
+
+.main h2 {
+    border-bottom: 2px solid #D62B74;
+    padding: 0 40px 40px;
+}
+
+.main h3 {
+     padding: 0px 20px 20px;
+}
+
+.filmo1 {
+    border-bottom: 2px solid #D62B74;
+    padding: 40px;
+}
+
+.filmo2 {
+    padding: 40px;
+
+}
+
+.going a {
+    display: block;
+}
+
+.going a:first-child {
+    border-bottom: 2px dashed #D62B74;
+    padding-bottom: 20px;
+}
+
+.going a:last-child {
+    padding-top: 20px;
+}
+
+.credit {
+    font-size: 22px;
+    font-style: italic;
+    border-top: 2px solid #D62B74;
+    padding: 40px;
+}
